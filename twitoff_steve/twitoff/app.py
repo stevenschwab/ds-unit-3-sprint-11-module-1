@@ -47,9 +47,17 @@ def create_app():
 
         # create two fake tweets in the DB
         tweet1 = Tweet(id=1, text="ryan's tweet text", user=ryan)
+        tweet3 = Tweet(id=3, text="ryan's 2nd tweet text", user=ryan)
+        tweet4 = Tweet(id=4, text="ryan's 3rd tweet text", user=ryan)
         DB.session.add(tweet1)
+        DB.session.add(tweet3)
+        DB.session.add(tweet4)
         tweet2 = Tweet(id=2, text="julian's tweet text", user=julian)
+        tweet5 = Tweet(id=5, text="julian's 2nd tweet text", user=julian)
+        tweet6 = Tweet(id=6, text="julian's 3rd tweet text", user=julian)
         DB.session.add(tweet2)
+        DB.session.add(tweet5)
+        DB.session.add(tweet6)
 
         # save the changes we just made to the database
         # "commit" the database changes
